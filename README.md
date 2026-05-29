@@ -9,7 +9,7 @@ Each task is self-contained and focuses on a specific concept or skill, making t
 | Task | Topic |
 |------|-------|
 | Task 1 | Exploring and Visualizing a Simple Dataset |
-| Task 2 | Coming soon... |
+| Task 2 | Stock Price Prediction |
 | Task 3 | Coming soon... |
 | Task 4 | Coming soon... |
 | Task 5 | Coming soon... |
